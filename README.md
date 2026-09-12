@@ -1,4 +1,6 @@
-<img width="3780" height="1323" alt="3" src="https://github.com/user-attachments/assets/4fe8362e-962d-4c72-8cfd-92fc16c0fbd9" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4fe8362e-962d-4c72-8cfd-92fc16c0fbd9" alt="El Patrón Único Banner" width="100%">
+</p>
 
 
 > *"Un Patrón para gobernarlos a todos, un Patrón para encontrarlos,*  
