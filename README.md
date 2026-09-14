@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4fe8362e-962d-4c72-8cfd-92fc16c0fbd9" alt="El Patrón Único Banner" width="100%">
+  <img src="https://github.com/user-attachments/assets/d9fab266-d9a8-4735-a3fe-26394a7fe79c" alt="El Patrón Único Banner" width="100%">
 </p>
-
 
 > *"Un Patrón para gobernarlos a todos, un Patrón para encontrarlos,*  
 > *un Patrón para atraerlos a todos y en las sombras atarlos."*  
