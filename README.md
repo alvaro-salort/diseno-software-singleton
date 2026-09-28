@@ -38,18 +38,17 @@ Para la resolución de los problemas, se optó por un enfoque conceptual y temá
 Asegúrate de contar con lo necesario antes de cruzar las puertas:
 
 * **Java Development Kit (JDK):** 17 o superior
-* **Herramienta de compilación:** Maven (o ejecución directa mediante IDE)
-* **IDE recomendado:** IntelliJ IDEA / Eclipse / VS Code
+* **IDE recomendado:** IntelliJ IDEA / Eclipse / VS Code (o terminal con javac/java)
 
 ---
 
 ## Estructura del Proyecto
 
-El código fuente está modularizado en paquetes independientes para garantizar bajo acoplamiento:
+El código fuente está modularizado en paquetes independientes:
 
 ```text
-src/main/java/com/facultad/diseno/
-├── MainPrincipal.java                           <-- Menú interactivo para probar cada ejercicio.
+src/
+├── MainPrincipal.java                           
 └── singleton/
     ├── ejercicio01_configuracion/
     │   ├── ConfiguracionComarca.java
@@ -61,35 +60,27 @@ src/main/java/com/facultad/diseno/
     │   └── README.md
     ├── ...
     └── ejercicio10_auditoria/
-        ├── AuditorSeguridadMordor.java
+        ├── LibroNegroMordor.java
         ├── MainEjercicio10.java
         └── README.md
-
 ```
 
 ---
 
 ## Ejecución
 
-El proyecto ofrece dos métodos para verificar las soluciones:
+El proyecto puede ejecutarse directamente desde cualquier IDE (IntelliJ IDEA, VS Code, Eclipse) o mediante la consola con `java`/`javac`:
 
 ### 1. Menú Centralizado (Recomendado)
 
-Ejecutá la clase principal en la raíz del proyecto para acceder a la consola interactiva:
+Ejecutá la clase principal para acceder al menú interactivo:
 
 ```text
-com.facultad.diseno.MainPrincipal
-
+MainPrincipal
 ```
-
-Al iniciarse, podés elegir el número del ejercicio (1 al 10) para ver la demostración de unicidad de referencias (`instanciaA == instanciaB`).
 
 ### 2. Ejecución Individual
 
-Cada paquete contiene su propio `MainEjercicioXX.java` con pruebas específicas de aislamiento para correrse de manera independiente desde el IDE o vía Maven:
+Cada paquete contiene su propio `MainEjercicioXX.java` para probarse de forma independiente desde el IDE o por terminal.
 
-```bash
-mvn exec:java -Dexec.mainClass="com.facultad.diseno.singleton.ejercicio01_configuracion.MainEjercicio01"
-
-```
 
