@@ -1,8 +1,12 @@
-# Ejercicio 01: Configuración maestra de la Comarca
+# Ejercicio 01: Configuración Maestra de la Comarca
 
-En la Tierra Media, La Comarca es la pacífica región donde habitan los hobbits. Para que toda la comunidad conviva en armonía, deben respetarse costumbres y directivas comunes, tales como el nombre del alcalde oficial, las raciones obligatorias del segundo desayuno o el tabaco preferido de la zona. Si cada rincón de La Comarca intentara leer y crear sus propias normas de forma independiente, desperdiciaríamos recursos y podríamos generar datos contradictorios. El desafío es cargar esta configuración maestra una sola vez y permitir que cualquier habitante o módulo del sistema pueda consultarla desde un único lugar.
+### Consigna y Restricciones Técnicas
+* Problema: Una aplicación modular necesita cargar propiedades de configuración clave-valor desde un archivo maestro al inicio de su ejecución, evitando lecturas redundantes de E/S e inconsistencias en memoria.
+* Restricciones: Constructor privado, método estático público para obtención de la referencia, instanciación perezosa (Lazy Initialization) y mecanismo de lectura inmutable por clave.
 
-## Justificación
-Para resolver este problema, implementé el patrón **Singleton**:
-- Declaré el constructor como privado (`private ConfiguracionComarca()`), impidiendo que otras clases puedan crear copias accidentales mediante el operador `new`.
-- Implementé el método estático `getInstancia()`, el cual crea la instancia únicamente cuando se solicita por primera vez (*inicialización diferida*) y devuelve siempre esa misma referencia en las llamadas siguientes.
+### Ambientación: El Libro Blanco de Bolsón Cerrado
+Las costumbres de la Comarca (el calendario de fiestas, los turnos de los Oficiales Fronterizos y las normas del Alcalde de Cavada Grande) se conservan en un único tomo maestro. Cualquier aldea o puesto de guardia debe consultar las mismas reglas sin duplicar pergaminos ni distorsionar la ley hobbit.
+
+### Clases del Paquete
+* ConfiguracionComarca.java: Singleton que encapsula el mapa de parámetros cargado una sola vez y expone lecturas seguras.
+* MainEjercicio01.java: Cliente de prueba que simula consultas desde Bolsón Cerrado y Delagua, comprobando la igualdad de referencias (instA == instB).
