@@ -3,7 +3,7 @@ package singleton.ejercicio03_logger;
 public class MainEjercicio03 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 03: Logger de Eventos (Minas Tirith) ===");
+        System.out.println("Ejercicio 03: Logger de Eventos (Minas Tirith)");
 
         CronicaMinasTirith logger1 = CronicaMinasTirith.getInstancia();
         CronicaMinasTirith logger2 = CronicaMinasTirith.getInstancia();

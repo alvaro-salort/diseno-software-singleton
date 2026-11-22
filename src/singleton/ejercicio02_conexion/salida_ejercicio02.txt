@@ -1,0 +1,7 @@
+Ejercicio 02: Conexión Única con los Palantíri
+-> Conexión única con los Palantíri iniciada.
+¿Es la misma conexión?: true
+Consulta ejecutada: 'SELECT tropas FROM Mordor' (Total operaciones: 1)
+Actualización ejecutada: 'UPDATE Defensas SET estado = 'ALERTA''
+Consulta ejecutada: 'SELECT fuegos FROM AmonDin' (Total operaciones: 3)
+Operaciones registradas en enlace 1: 3

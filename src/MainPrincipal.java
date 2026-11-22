@@ -116,50 +116,48 @@ public class MainPrincipal {
 
     private static void ejecutarTodos() throws InterruptedException {
         MainEjercicio01.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio02.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio03.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio04.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio05.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio06.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio07.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio08.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio09.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio10.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio11.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio12.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio13.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio14.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio15.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio16.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio17.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio18.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio19.main(new String[]{});
-        System.out.println("\n----------------------------------------\n");
+        System.out.println();
         MainEjercicio20.main(new String[]{});
     }
 
     private static void imprimirMenu() {
-        System.out.println("=============================================");
-        System.out.println("     EJERCICIOS PATRÓN SINGLETON EN JAVA     ");
-        System.out.println("=============================================");
+        System.out.println("Ejercicios de Singleton");
         System.out.println(" 1. Ejercicio 01: Configuración de la Comarca");
         System.out.println(" 2. Ejercicio 02: Conexión con los Palantíri");
         System.out.println(" 3. Ejercicio 03: Logger de Minas Tirith");
@@ -182,6 +180,5 @@ public class MainPrincipal {
         System.out.println(" 20. Ejercicio 20: Turnos de Consultorio");
         System.out.println(" 21. Ejecutar todos");
         System.out.println("  0. Salir");
-        System.out.println("---------------------------------------------");
     }
 }

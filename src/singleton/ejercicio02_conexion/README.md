@@ -10,3 +10,7 @@ Alinear un Palantír exige una enorme concentración y energía. Abrir múltiple
 ### Clases del Paquete
 * GestorConexionPalantir.java: Singleton que simula el establecimiento del canal vidente y centraliza las operaciones sobre la piedra.
 * MainEjercicio02.java: Simulación donde distintos módulos de inteligencia militar operan sobre la misma piedra sin duplicar conexiones físicas.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio02.png)

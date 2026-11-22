@@ -1,0 +1,45 @@
+Ejercicio 15: Gestor Concurrente de Reservas (Sala de Lectura, Rivendell)
+¿Es el mismo gestor?: true
+[Socio Socio-1] RESERVA ACEPTADA: Asiento 1 (lugares restantes: 9)
+[Socio Socio-2] RESERVA ACEPTADA: Asiento 2 (lugares restantes: 8)
+[Socio Socio-3] RESERVA ACEPTADA: Asiento 3 (lugares restantes: 7)
+[Socio Socio-4] RESERVA ACEPTADA: Asiento 4 (lugares restantes: 6)
+[Socio Socio-5] RESERVA ACEPTADA: Asiento 5 (lugares restantes: 5)
+[Socio Socio-7] RESERVA ACEPTADA: Asiento 6 (lugares restantes: 4)
+[Socio Socio-9] RESERVA ACEPTADA: Asiento 7 (lugares restantes: 3)
+[Socio Socio-11] RESERVA ACEPTADA: Asiento 8 (lugares restantes: 2)
+[Socio Socio-13] RESERVA ACEPTADA: Asiento 9 (lugares restantes: 1)
+[Socio Socio-15] RESERVA ACEPTADA: Asiento 10 (lugares restantes: 0)
+[Socio Socio-17] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-20] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-19] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-21] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-22] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-23] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-24] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-26] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-28] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-30] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-32] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-34] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-6] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-10] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-14] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-18] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-27] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-29] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-31] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-33] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-8] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-12] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-16] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-25] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-35] RECHAZADO: No quedan lugares disponibles.
+
+--- Resultado final ---
+Reservas activas: 10
+Lugares disponibles: 0
+Socios con reserva: [Socio-3, Socio-2, Socio-1, Socio-7, Socio-5, Socio-4, Socio-9, Socio-15, Socio-13, Socio-11]
+¿Reservas <= 10 y disponibilidad >= 0?: true
+[Socio Socio-Inexistente] RECHAZADO: No existe reserva para cancelar.
+¿Lugares tras cancelar inexistente (debe ser igual): true)

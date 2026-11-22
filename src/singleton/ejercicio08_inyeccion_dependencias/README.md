@@ -12,3 +12,7 @@ El banco de Erebor procesa intercambios de oro y gemas. Para evitar que los merc
 * PasarelaBovedaErebor.java: Implementación Singleton que respeta la interfaz.
 * ServicioComercial.java: Consumidor que recibe la instancia a través del constructor (IoC/DI).
 * MainEjercicio08.java: Demuestra el funcionamiento desacoplado con la pasarela real y la facilidad de probar con un doble de prueba.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio08.png)

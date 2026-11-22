@@ -12,7 +12,7 @@ public class MainEjercicio19 {
     private static final int TOTAL_DOCS = NUM_HILOS * DOCS_POR_HILO;
 
     public static void main(String[] args) throws InterruptedException {
-        System.out.println("=== Ejercicio 19: Cola Compartida de Impresión Administrativa (Minas Tirith) ===");
+        System.out.println("Ejercicio 19: Cola Compartida de Impresión Administrativa (Minas Tirith)");
 
         GestorImpresionHospitalMinasTirith gestorH1 = GestorImpresionHospitalMinasTirith.getInstancia();
         GestorImpresionHospitalMinasTirith gestorH2 = GestorImpresionHospitalMinasTirith.getInstancia();

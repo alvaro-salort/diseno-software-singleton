@@ -11,3 +11,7 @@ En Minas Tirith, cada avistamiento en los Campos del Pelennor y cada alerta de l
 * NivelSeveridad.java: Enumerador con los niveles INFO, WARNING y ERROR.
 * CronistaMinasTirith.java: Singleton que formatea los mensajes con fecha/hora y canaliza la salida de forma ordenada.
 * MainEjercicio03.java: Simulación cliente que envía alertas de los centinelas y valida el registro cronológico centralizado.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio03.png)

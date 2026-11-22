@@ -11,3 +11,7 @@ La atmósfera de la travesía alterna entre la luz dorada y plateada del bosque 
 * TipoTema.java: Enum con las variantes visuales y sus paletas de color asociadas.
 * GestorTemaVisual.java: Singleton que almacena y propaga el estado visual activo de manera transversal.
 * MainEjercicio06.java: Demuestra cómo dos vistas independientes reflejan de inmediato el cambio de tema sin fragmentar el estado.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio06.png)

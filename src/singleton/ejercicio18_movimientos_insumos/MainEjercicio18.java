@@ -6,7 +6,7 @@ import java.util.Map;
 public class MainEjercicio18 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 18: Registro Compartido de Movimientos de Insumos (Minas Tirith) ===");
+        System.out.println("Ejercicio 18: Registro Compartido de Movimientos de Insumos (Minas Tirith)");
 
         RegistroMovimientosInsumosMinasTirith deposito = RegistroMovimientosInsumosMinasTirith.getInstancia();
         RegistroMovimientosInsumosMinasTirith consultorios = RegistroMovimientosInsumosMinasTirith.getInstancia();
@@ -42,8 +42,13 @@ public class MainEjercicio18 {
         }
 
         List<RegistroMovimientosInsumosMinasTirith.Movimiento> historial = consultorios.consultarHistorial();
-        historial.clear();
-        System.out.println("\nTras limpiar la lista devuelta, total en registro (debe mantenerse): "
+        try {
+            historial.clear();
+            System.out.println("[FALLO] La lista devuelta se pudo modificar");
+        } catch (UnsupportedOperationException ignored) {
+            System.out.println("\nLa lista devuelta es de solo lectura.");
+        }
+        System.out.println("Total en registro tras el intento (debe mantenerse): "
                 + deposito.consultarHistorial().size());
     }
 }

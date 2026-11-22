@@ -3,7 +3,7 @@ package singleton.ejercicio10_auditoria;
 public class MainEjercicio10 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 10: Auditoría de Seguridad (Mordor) ===");
+        System.out.println("Ejercicio 10: Auditoría de Seguridad (Mordor)");
 
         LibroNegroMordor auditor1 = LibroNegroMordor.getInstancia();
         LibroNegroMordor auditor2 = LibroNegroMordor.getInstancia();

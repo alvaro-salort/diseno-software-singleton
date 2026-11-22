@@ -6,7 +6,7 @@ import java.util.List;
 public class MainEjercicio14 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 14: Administrador Único de Préstamos (Minas Tirith) ===");
+        System.out.println("Ejercicio 14: Administrador Único de Préstamos (Minas Tirith)");
 
         GestorPrestamosMinasTirith mostrador1 = GestorPrestamosMinasTirith.getInstancia();
         GestorPrestamosMinasTirith mostrador2 = GestorPrestamosMinasTirith.getInstancia();

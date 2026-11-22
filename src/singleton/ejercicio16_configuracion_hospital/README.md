@@ -10,3 +10,7 @@ Las Casas de Curación de Minas Tirith se rigen por las directivas de los sanado
 ### Clases del Paquete
 * ConfiguracionCasasCuracionMinasTirith.java: Singleton con inicialización diferida (Lazy Initialization) y validaciones de rango horario.
 * MainEjercicio16.java: Demostración que verifica la instanciación tardía y el acceso compartido desde Recepción y Consultorios.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio16.png)

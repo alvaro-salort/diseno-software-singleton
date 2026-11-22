@@ -10,3 +10,7 @@ Los mapas de Arnor, los fragmentos de la espada Narsil y los manuscritos del Rei
 ### Clases del Paquete
 * CatalogoLibrosGondor.java: Singleton que gestiona la colección interna de manuscritos y previene duplicados o inconsistencias de stock.
 * MainEjercicio13.java: Demostración visual donde la pantalla del personal registra un tomo y la pantalla de consulta lo recupera al instante sin recargar datos.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio13.png)

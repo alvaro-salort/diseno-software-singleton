@@ -1,0 +1,5 @@
+Ejercicio 01: Configuración de la Comarca
+¿Es la misma instancia?: true
+Región: La Comarca
+Alcalde: Will Pieblanco
+Segundo desayuno: Obligatorio

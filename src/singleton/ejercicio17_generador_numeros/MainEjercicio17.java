@@ -5,7 +5,7 @@ import java.util.List;
 public class MainEjercicio17 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 17: Generador Central de Números de Atención (Minas Tirith) ===");
+        System.out.println("Ejercicio 17: Generador Central de Números de Atención (Minas Tirith)");
 
         GeneradorNumerosAtencionMinasTirith terminalA = GeneradorNumerosAtencionMinasTirith.getInstancia();
         GeneradorNumerosAtencionMinasTirith terminalB = GeneradorNumerosAtencionMinasTirith.getInstancia();

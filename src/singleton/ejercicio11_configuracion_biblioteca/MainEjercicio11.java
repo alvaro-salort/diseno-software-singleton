@@ -3,7 +3,7 @@ package singleton.ejercicio11_configuracion_biblioteca;
 public class MainEjercicio11 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 11: Configuración General de la Biblioteca (Rivendell) ===");
+        System.out.println("Ejercicio 11: Configuración General de la Biblioteca (Rivendell)");
 
         ConfiguracionBibliotecaRivendell moduloPrestamos = ConfiguracionBibliotecaRivendell.getInstancia();
         ConfiguracionBibliotecaRivendell moduloConsultas = ConfiguracionBibliotecaRivendell.getInstancia();

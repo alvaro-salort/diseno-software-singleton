@@ -1,0 +1,22 @@
+Ejercicio 12: Registro Centralizado de Actividades (Biblioteca)
+[Registro] 2026-11-22 18:52:57 | Préstamos | Socio Aragorn retira 'El Silmarillion'
+[Registro] 2026-11-22 18:52:58 | Devoluciones | Socio Legolas devuelve 'El Hobbit'
+[Registro] 2026-11-22 18:52:58 | Atención Socios | Socio Gimli solicita carnet de socio
+[Registro] 2026-11-22 18:52:58 | Préstamos | Socio Frodo retira 'Señor de los Anillos'
+[Registro] 2026-11-22 18:52:58 | Devoluciones | Socio Sam devuelve 'Las dos torres'
+
+Historial completo (orden de incorporación):
+  2026-11-22 18:52:57 | Préstamos | Socio Aragorn retira 'El Silmarillion'
+  2026-11-22 18:52:58 | Devoluciones | Socio Legolas devuelve 'El Hobbit'
+  2026-11-22 18:52:58 | Atención Socios | Socio Gimli solicita carnet de socio
+  2026-11-22 18:52:58 | Préstamos | Socio Frodo retira 'Señor de los Anillos'
+  2026-11-22 18:52:58 | Devoluciones | Socio Sam devuelve 'Las dos torres'
+
+Filtrar por sector 'Préstamos':
+  2026-11-22 18:52:57 | Préstamos | Socio Aragorn retira 'El Silmarillion'
+  2026-11-22 18:52:58 | Préstamos | Socio Frodo retira 'Señor de los Anillos'
+
+Total de eventos registrados: 5
+
+La lista devuelta es de solo lectura.
+Total en el registro tras el intento (debe seguir siendo igual): 5

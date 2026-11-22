@@ -3,7 +3,7 @@ package singleton.ejercicio16_configuracion_hospital;
 public class MainEjercicio16 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 16: Configuración General de un Hospital (Casas de Curación) ===");
+        System.out.println("Ejercicio 16: Configuración General de un Hospital (Casas de Curación)");
 
         ConfiguracionCasasCuracionMinasTirith recepcion = ConfiguracionCasasCuracionMinasTirith.getInstancia();
         ConfiguracionCasasCuracionMinasTirith consultorios = ConfiguracionCasasCuracionMinasTirith.getInstancia();

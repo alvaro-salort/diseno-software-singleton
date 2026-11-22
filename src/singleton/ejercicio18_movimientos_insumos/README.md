@@ -10,3 +10,7 @@ La Athelas es la planta curativa más valiosa de Gondor. Su flujo desde los vall
 ### Clases del Paquete
 * RegistroMovimientosInsumosMinasTirith.java: Singleton que procesa movimientos de entrada/salida, calcula saldos acumulados y protege la bitácora.
 * MainEjercicio18.java: Simulación de carga inicial de insumos y egresos simultáneos desde diferentes sectores de curación.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio18.png)

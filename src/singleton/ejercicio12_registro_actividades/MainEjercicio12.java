@@ -5,7 +5,7 @@ import java.util.List;
 public class MainEjercicio12 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 12: Registro Centralizado de Actividades (Biblioteca) ===");
+        System.out.println("Ejercicio 12: Registro Centralizado de Actividades (Biblioteca)");
 
         RegistroActividadesBiblioteca registro = RegistroActividadesBiblioteca.getInstancia();
 
@@ -29,8 +29,13 @@ public class MainEjercicio12 {
 
         System.out.println("\nTotal de eventos registrados: " + registro.getTotalEventos());
 
-        historial.clear();
-        System.out.println("\nTras limpiar la lista devuelta, total en el registro (debe seguir siendo igual): "
+        try {
+            historial.clear();
+            System.out.println("[FALLO] La lista devuelta se pudo modificar");
+        } catch (UnsupportedOperationException ignored) {
+            System.out.println("\nLa lista devuelta es de solo lectura.");
+        }
+        System.out.println("Total en el registro tras el intento (debe seguir siendo igual): "
                 + registro.getTotalEventos());
     }
 }

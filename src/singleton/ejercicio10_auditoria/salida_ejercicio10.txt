@@ -1,0 +1,5 @@
+Ejercicio 10: Auditoría de Seguridad (Mordor)
+¿Es el mismo auditor?: true
+Auditoría: [2026-11-22 18:52:56] Usuario: BocaDeSauron | Acción: ELEVACION_PRIVILEGIOS | Detalle: Mando sobre legiones.
+Auditoría: [2026-11-22 18:52:56] Usuario: ReyBrujo | Acción: MODIFICACION_RUTA | Detalle: Avance hacia Minas Tirith.
+Total de eventos registrados: 2

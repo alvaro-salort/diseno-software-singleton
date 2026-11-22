@@ -10,7 +10,7 @@ public class MainEjercicio20 {
     private static final int NUM_HILOS = 25;
 
     public static void main(String[] args) throws InterruptedException {
-        System.out.println("=== Ejercicio 20: Administrador Concurrente de Turnos (Casas de Curación) ===");
+        System.out.println("Ejercicio 20: Administrador Concurrente de Turnos (Casas de Curación)");
 
         GestorTurnosCasasCuracion recepcion = GestorTurnosCasasCuracion.getInstancia();
         GestorTurnosCasasCuracion autoservicio = GestorTurnosCasasCuracion.getInstancia();

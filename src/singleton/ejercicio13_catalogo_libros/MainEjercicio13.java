@@ -5,7 +5,7 @@ import java.util.List;
 public class MainEjercicio13 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 13: Catálogo Compartido de Libros (Gondor) ===");
+        System.out.println("Ejercicio 13: Catálogo Compartido de Libros (Gondor)");
 
         CatalogoLibrosGondor pantallaPersonal = CatalogoLibrosGondor.getInstancia();
         CatalogoLibrosGondor pantallaConsulta = CatalogoLibrosGondor.getInstancia();

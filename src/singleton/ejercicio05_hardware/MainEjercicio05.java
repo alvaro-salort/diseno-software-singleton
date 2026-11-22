@@ -3,7 +3,7 @@ package singleton.ejercicio05_hardware;
 public class MainEjercicio05 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 05: Controlador de Hardware Único ===");
+        System.out.println("Ejercicio 05: Controlador de Hardware Único");
 
         GranMartilloForja m1 = GranMartilloForja.getInstancia();
         GranMartilloForja m2 = GranMartilloForja.getInstancia();

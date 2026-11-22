@@ -1,0 +1,49 @@
+Ejercicio 17: Generador Central de Números de Atención (Minas Tirith)
+¿Es el mismo generador en las tres terminales?: true
+[Terminal Terminal-A] Número asignado: 1
+[Terminal Terminal-B] Número asignado: 2
+[Terminal Terminal-C] Número asignado: 3
+[Terminal Terminal-A] Número asignado: 4
+[Terminal Terminal-B] Número asignado: 5
+[Terminal Terminal-C] Número asignado: 6
+[Terminal Terminal-A] Número asignado: 7
+[Terminal Terminal-B] Número asignado: 8
+[Terminal Terminal-C] Número asignado: 9
+[Terminal Terminal-A] Número asignado: 10
+[Terminal Terminal-B] Número asignado: 11
+[Terminal Terminal-C] Número asignado: 12
+[Terminal Terminal-A] Número asignado: 13
+[Terminal Terminal-B] Número asignado: 14
+[Terminal Terminal-C] Número asignado: 15
+[Terminal Terminal-A] Número asignado: 16
+[Terminal Terminal-B] Número asignado: 17
+[Terminal Terminal-C] Número asignado: 18
+[Terminal Terminal-A] Número asignado: 19
+[Terminal Terminal-B] Número asignado: 20
+
+Último número emitido (sin incrementar): 20
+
+Historial completo de números entregados:
+  Número 1 solicitado por terminal: Terminal-A
+  Número 2 solicitado por terminal: Terminal-B
+  Número 3 solicitado por terminal: Terminal-C
+  Número 4 solicitado por terminal: Terminal-A
+  Número 5 solicitado por terminal: Terminal-B
+  Número 6 solicitado por terminal: Terminal-C
+  Número 7 solicitado por terminal: Terminal-A
+  Número 8 solicitado por terminal: Terminal-B
+  Número 9 solicitado por terminal: Terminal-C
+  Número 10 solicitado por terminal: Terminal-A
+  Número 11 solicitado por terminal: Terminal-B
+  Número 12 solicitado por terminal: Terminal-C
+  Número 13 solicitado por terminal: Terminal-A
+  Número 14 solicitado por terminal: Terminal-B
+  Número 15 solicitado por terminal: Terminal-C
+  Número 16 solicitado por terminal: Terminal-A
+  Número 17 solicitado por terminal: Terminal-B
+  Número 18 solicitado por terminal: Terminal-C
+  Número 19 solicitado por terminal: Terminal-A
+  Número 20 solicitado por terminal: Terminal-B
+
+Total de números entregados: 20
+¿Números consecutivos sin repetir (1..N)?: true

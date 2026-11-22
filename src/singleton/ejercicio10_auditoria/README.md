@@ -11,3 +11,7 @@ En la Torre Oscura, cada modificación de privilegios y acceso a las bóvedas se
 * EventoSeguridad.java: Registro inmutable con identificador de sesión, acción y timestamp.
 * AuditorLibroNegro.java: Singleton blindado contra accesos por Reflexión y concurrencia pesada.
 * MainEjercicio10.java: Simula operadores registrando eventos de alta seguridad y somete a prueba la barrera defensiva contra intentos de instanciación reflectiva.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio10.png)

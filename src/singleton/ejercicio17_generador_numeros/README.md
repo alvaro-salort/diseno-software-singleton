@@ -10,3 +10,7 @@ Tras la Batalla de los Campos del Pelennor, cientos de combatientes se agolpan a
 ### Clases del Paquete
 * GeneradorNumerosAtencionMinasTirith.java: Singleton que gestiona el contador correlativo y el registro de la terminal solicitante.
 * MainEjercicio17.java: Simulación secuencial alternada de 20 peticiones provenientes de 3 puestos de guardia sin generar números repetidos.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio17.png)

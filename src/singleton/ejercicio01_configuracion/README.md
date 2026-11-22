@@ -10,3 +10,7 @@ Las costumbres de la Comarca (el calendario de fiestas, los turnos de los Oficia
 ### Clases del Paquete
 * ConfiguracionComarca.java: Singleton que encapsula el mapa de parámetros cargado una sola vez y expone lecturas seguras.
 * MainEjercicio01.java: Cliente de prueba que simula consultas desde Bolsón Cerrado y Delagua, comprobando la igualdad de referencias (instA == instB).
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio01.png)

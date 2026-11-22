@@ -3,7 +3,7 @@ package singleton.ejercicio07_cola_impresion;
 public class MainEjercicio07 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 07: Cola de Impresión de Pergaminos ===");
+        System.out.println("Ejercicio 07: Cola de Impresión de Pergaminos");
 
         PergaminosBatallaGondor impresora1 = PergaminosBatallaGondor.getInstancia();
         PergaminosBatallaGondor impresora2 = PergaminosBatallaGondor.getInstancia();

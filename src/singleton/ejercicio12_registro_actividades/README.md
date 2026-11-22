@@ -10,3 +10,7 @@ En la Casa de Elrond, los escribas y traductores registran cada lectura de perga
 ### Clases del Paquete
 * RegistroActividadesBiblioteca.java: Singleton que administra la lista privada de eventos y ofrece consultas inmutables.
 * MainEjercicio12.java: Simulación cliente donde distintos escribas asientan movimientos simultáneos y consultan el historial filtrado.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio12.png)

@@ -1,0 +1,19 @@
+Ejercicio 13: Catálogo Compartido de Libros (Gondor)
+¿Es el mismo catálogo en ambas pantallas?: true
+Libro agregado: [L001] El Hobbit - J.R.R. Tolkien (ejemplares: 3)
+Libro agregado: [L002] El Señor de los Anillos - J.R.R. Tolkien (ejemplares: 2)
+Libro agregado: [L003] El Silmarillion - J.R.R. Tolkien (ejemplares: 1)
+Error: Ya existe un libro con el código 'L001'.
+Error: El título no puede estar vacío.
+Error: La cantidad de ejemplares no puede ser negativa.
+
+Catálogo visto desde la pantalla de consulta (sin recargar):
+  [L003] El Silmarillion - J.R.R. Tolkien (ejemplares: 1)
+  [L002] El Señor de los Anillos - J.R.R. Tolkien (ejemplares: 2)
+  [L001] El Hobbit - J.R.R. Tolkien (ejemplares: 3)
+Cantidad actualizada para 'L001': 10
+
+Tras actualizar 'El Hobbit' a 10 ejemplares desde Consulta:
+  [L003] El Silmarillion - J.R.R. Tolkien (ejemplares: 1)
+  [L002] El Señor de los Anillos - J.R.R. Tolkien (ejemplares: 2)
+  [L001] El Hobbit - J.R.R. Tolkien (ejemplares: 10)

@@ -1,0 +1,4 @@
+Ejercicio 08: Inyección de Dependencias con Singleton
+Pago procesado en Erebor: 1000.0 monedas de oro de Rey Elessar
+Pago procesado en Erebor: 500.0 monedas de oro de Rey Theoden
+[Test Mock]: Cobro simulado de 200.0 a Cliente Prueba

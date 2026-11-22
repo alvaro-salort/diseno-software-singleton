@@ -1,0 +1,447 @@
+Singleton - El Señor de los Anillos
+Salida de consola
+
+Ejercicio 01 - ejercicio01_configuracion
+Ejercicio 01: Configuración de la Comarca
+¿Es la misma instancia?: true
+Región: La Comarca
+Alcalde: Will Pieblanco
+Segundo desayuno: Obligatorio
+
+Ejercicio 02 - ejercicio02_conexion
+Ejercicio 02: Conexión Única con los Palantíri
+-> Conexión única con los Palantíri iniciada.
+¿Es la misma conexión?: true
+Consulta ejecutada: 'SELECT tropas FROM Mordor' (Total operaciones: 1)
+Actualización ejecutada: 'UPDATE Defensas SET estado = 'ALERTA''
+Consulta ejecutada: 'SELECT fuegos FROM AmonDin' (Total operaciones: 3)
+Operaciones registradas en enlace 1: 3
+
+Ejercicio 03 - ejercicio03_logger
+Ejercicio 03: Logger de Eventos (Minas Tirith)
+¿Es el mismo logger?: true
+[2026-11-22 18:52:42] [INFO] Cambio de guardia completado.
+[2026-11-22 18:52:42] [WARNING] Sombras detectadas cerca de Osgiliath.
+[2026-11-22 18:52:42] [ERROR] Ataque inminente a los muros.
+
+Ejercicio 04 - ejercicio04_cache
+Ejercicio 04: Caché en Memoria (Rivendell)
+¿Es la misma instancia?: true
+Obtener 'espada': Fragmentos de Narsil
+¿Contiene 'anillo'?: true
+¿Contiene 'anillo' luego de eliminar?: false
+Cantidad de elementos: 1
+
+Ejercicio 05 - ejercicio05_hardware
+Ejercicio 05: Controlador de Hardware Único
+¿Es el mismo controlador de hardware?: true
+Ejecutando comando en el martillo: FORJAR_ESPADA
+Comando 'FORJAR_ESCUDO' rechazado: el martillo está MANTENIMIENTO
+Ejecutando comando en el martillo: FORJAR_ESCUDO
+
+Ejercicio 06 - ejercicio06_tema
+Ejercicio 06: Gestor de Temas Visuales
+¿Es el mismo gestor de tema?: true
+Tema inicial en vista 1: CLARO_LORIEN
+Color de fondo en vista 2: #FFFFFF
+Tema en vista 2 luego de alternar: OSCURO_MORDOR
+
+Ejercicio 07 - ejercicio07_cola_impresion
+Ejercicio 07: Cola de Impresión de Pergaminos
+¿Es la misma cola?: true
+Encolado: 'estrategia_defensa.txt' enviado por Faramir
+Encolado: 'suministros_flechas.txt' enviado por Beregond
+Pendientes: 2
+Imprimiendo pergamino: 'estrategia_defensa.txt' enviado por Faramir
+Imprimiendo pergamino: 'suministros_flechas.txt' enviado por Beregond
+La cola de impresión está vacía.
+
+Ejercicio 08 - ejercicio08_inyeccion_dependencias
+Ejercicio 08: Inyección de Dependencias con Singleton
+Pago procesado en Erebor: 1000.0 monedas de oro de Rey Elessar
+Pago procesado en Erebor: 500.0 monedas de oro de Rey Theoden
+[Test Mock]: Cobro simulado de 200.0 a Cliente Prueba
+
+Ejercicio 09 - ejercicio09_metricas
+Ejercicio 09: Métricas de Rendimiento (Saruman)
+¿Es el mismo colector?: true
+--- Resumen de Métricas de Saruman ---
+ • mensajes.cuervos_despachados: 1
+ • avistamiento.jinetes_rohan: 3
+
+Ejercicio 10 - ejercicio10_auditoria
+Ejercicio 10: Auditoría de Seguridad (Mordor)
+¿Es el mismo auditor?: true
+Auditoría: [2026-11-22 18:52:56] Usuario: BocaDeSauron | Acción: ELEVACION_PRIVILEGIOS | Detalle: Mando sobre legiones.
+Auditoría: [2026-11-22 18:52:56] Usuario: ReyBrujo | Acción: MODIFICACION_RUTA | Detalle: Avance hacia Minas Tirith.
+Total de eventos registrados: 2
+
+Ejercicio 11 - ejercicio11_configuracion_biblioteca
+Ejercicio 11: Configuración General de la Biblioteca (Rivendell)
+¿Es la misma instancia en ambos módulos?: true
+Configuración inicial:
+  Nombre: Biblioteca de Rivendell
+  Máx libros por socio: 5
+  Plazo de devolución (días): 30
+
+Tras modificar el plazo desde Préstamos (14 días):
+  Plazo visto desde Consultas: 14
+Error: El máximo de libros por socio debe ser mayor a cero.
+Error: El nombre de la biblioteca no puede estar vacío.
+
+Valores tras intentos inválidos (deben mantenerse):
+  Nombre: Biblioteca de Rivendell
+  Máx libros: 5
+
+Ejercicio 12 - ejercicio12_registro_actividades
+Ejercicio 12: Registro Centralizado de Actividades (Biblioteca)
+[Registro] 2026-11-22 18:52:57 | Préstamos | Socio Aragorn retira 'El Silmarillion'
+[Registro] 2026-11-22 18:52:58 | Devoluciones | Socio Legolas devuelve 'El Hobbit'
+[Registro] 2026-11-22 18:52:58 | Atención Socios | Socio Gimli solicita carnet de socio
+[Registro] 2026-11-22 18:52:58 | Préstamos | Socio Frodo retira 'Señor de los Anillos'
+[Registro] 2026-11-22 18:52:58 | Devoluciones | Socio Sam devuelve 'Las dos torres'
+
+Historial completo (orden de incorporación):
+  2026-11-22 18:52:57 | Préstamos | Socio Aragorn retira 'El Silmarillion'
+  2026-11-22 18:52:58 | Devoluciones | Socio Legolas devuelve 'El Hobbit'
+  2026-11-22 18:52:58 | Atención Socios | Socio Gimli solicita carnet de socio
+  2026-11-22 18:52:58 | Préstamos | Socio Frodo retira 'Señor de los Anillos'
+  2026-11-22 18:52:58 | Devoluciones | Socio Sam devuelve 'Las dos torres'
+
+Filtrar por sector 'Préstamos':
+  2026-11-22 18:52:57 | Préstamos | Socio Aragorn retira 'El Silmarillion'
+  2026-11-22 18:52:58 | Préstamos | Socio Frodo retira 'Señor de los Anillos'
+
+Total de eventos registrados: 5
+
+La lista devuelta es de solo lectura.
+Total en el registro tras el intento (debe seguir siendo igual): 5
+
+Ejercicio 13 - ejercicio13_catalogo_libros
+Ejercicio 13: Catálogo Compartido de Libros (Gondor)
+¿Es el mismo catálogo en ambas pantallas?: true
+Libro agregado: [L001] El Hobbit - J.R.R. Tolkien (ejemplares: 3)
+Libro agregado: [L002] El Señor de los Anillos - J.R.R. Tolkien (ejemplares: 2)
+Libro agregado: [L003] El Silmarillion - J.R.R. Tolkien (ejemplares: 1)
+Error: Ya existe un libro con el código 'L001'.
+Error: El título no puede estar vacío.
+Error: La cantidad de ejemplares no puede ser negativa.
+
+Catálogo visto desde la pantalla de consulta (sin recargar):
+  [L003] El Silmarillion - J.R.R. Tolkien (ejemplares: 1)
+  [L002] El Señor de los Anillos - J.R.R. Tolkien (ejemplares: 2)
+  [L001] El Hobbit - J.R.R. Tolkien (ejemplares: 3)
+Cantidad actualizada para 'L001': 10
+
+Tras actualizar 'El Hobbit' a 10 ejemplares desde Consulta:
+  [L003] El Silmarillion - J.R.R. Tolkien (ejemplares: 1)
+  [L002] El Señor de los Anillos - J.R.R. Tolkien (ejemplares: 2)
+  [L001] El Hobbit - J.R.R. Tolkien (ejemplares: 10)
+
+Ejercicio 14 - ejercicio14_gestion_prestamos
+Ejercicio 14: Administrador Único de Préstamos (Minas Tirith)
+¿Es el mismo administrador en ambos mostradores?: true
+PRÉSTAMO REGISTRADO: Ejemplar E001 -> Socio: Frodo (fecha: 2026-11-22)
+RECHAZADO: El ejemplar 'E001' ya está prestado a Frodo.
+PRÉSTAMO REGISTRADO: Ejemplar E002 -> Socio: Sam (fecha: 2026-11-22)
+
+Préstamos activos de Frodo:
+  Ejemplar E001 -> Socio: Frodo (fecha: 2026-11-22)
+
+Préstamos activos de Sam:
+  Ejemplar E002 -> Socio: Sam (fecha: 2026-11-22)
+DEVOLUCIÓN REGISTRADA: Ejemplar E001 -> Socio: Frodo (fecha: 2026-11-22) - ejemplar habilitado nuevamente.
+RECHAZADO: El ejemplar 'E001' no tiene un préstamo activo.
+PRÉSTAMO REGISTRADO: Ejemplar E001 -> Socio: Merry (fecha: 2026-11-22)
+
+Ejercicio 15 - ejercicio15_reservas_sala_lectura
+Ejercicio 15: Gestor Concurrente de Reservas (Sala de Lectura, Rivendell)
+¿Es el mismo gestor?: true
+[Socio Socio-1] RESERVA ACEPTADA: Asiento 1 (lugares restantes: 9)
+[Socio Socio-2] RESERVA ACEPTADA: Asiento 2 (lugares restantes: 8)
+[Socio Socio-3] RESERVA ACEPTADA: Asiento 3 (lugares restantes: 7)
+[Socio Socio-4] RESERVA ACEPTADA: Asiento 4 (lugares restantes: 6)
+[Socio Socio-5] RESERVA ACEPTADA: Asiento 5 (lugares restantes: 5)
+[Socio Socio-7] RESERVA ACEPTADA: Asiento 6 (lugares restantes: 4)
+[Socio Socio-9] RESERVA ACEPTADA: Asiento 7 (lugares restantes: 3)
+[Socio Socio-11] RESERVA ACEPTADA: Asiento 8 (lugares restantes: 2)
+[Socio Socio-13] RESERVA ACEPTADA: Asiento 9 (lugares restantes: 1)
+[Socio Socio-15] RESERVA ACEPTADA: Asiento 10 (lugares restantes: 0)
+[Socio Socio-17] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-20] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-19] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-21] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-22] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-23] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-24] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-26] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-28] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-30] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-32] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-34] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-6] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-10] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-14] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-18] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-27] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-29] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-31] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-33] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-8] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-12] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-16] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-25] RECHAZADO: No quedan lugares disponibles.
+[Socio Socio-35] RECHAZADO: No quedan lugares disponibles.
+
+--- Resultado final ---
+Reservas activas: 10
+Lugares disponibles: 0
+Socios con reserva: [Socio-3, Socio-2, Socio-1, Socio-7, Socio-5, Socio-4, Socio-9, Socio-15, Socio-13, Socio-11]
+¿Reservas <= 10 y disponibilidad >= 0?: true
+[Socio Socio-Inexistente] RECHAZADO: No existe reserva para cancelar.
+¿Lugares tras cancelar inexistente (debe ser igual): true)
+
+Ejercicio 16 - ejercicio16_configuracion_hospital
+Ejercicio 16: Configuración General de un Hospital (Casas de Curación)
+¿Es la misma instancia en Recepción y Consultorios?: true
+Configuración inicial:
+  Nombre: Casas de Curación de Minas Tirith
+  Apertura: 8:00
+  Cierre: 20:00
+  Duración turno: 30 min
+
+Tras modificar desde Recepción:
+  Apertura vista desde Consultorios: 9:00
+  Cierre visto desde Consultorios: 18:00
+  Duración vista desde Consultorios: 20 min
+Error: El horario de cierre debe ser posterior al de apertura.
+Error: La duración del turno debe ser positiva.
+
+Tras intentos inválidos (deben mantenerse los valores previos):
+  Apertura: 9:00
+  Cierre: 18:00
+  Duración: 20 min
+
+¿Una tercera consulta crea nueva instancia?: false
+
+Ejercicio 17 - ejercicio17_generador_numeros
+Ejercicio 17: Generador Central de Números de Atención (Minas Tirith)
+¿Es el mismo generador en las tres terminales?: true
+[Terminal Terminal-A] Número asignado: 1
+[Terminal Terminal-B] Número asignado: 2
+[Terminal Terminal-C] Número asignado: 3
+[Terminal Terminal-A] Número asignado: 4
+[Terminal Terminal-B] Número asignado: 5
+[Terminal Terminal-C] Número asignado: 6
+[Terminal Terminal-A] Número asignado: 7
+[Terminal Terminal-B] Número asignado: 8
+[Terminal Terminal-C] Número asignado: 9
+[Terminal Terminal-A] Número asignado: 10
+[Terminal Terminal-B] Número asignado: 11
+[Terminal Terminal-C] Número asignado: 12
+[Terminal Terminal-A] Número asignado: 13
+[Terminal Terminal-B] Número asignado: 14
+[Terminal Terminal-C] Número asignado: 15
+[Terminal Terminal-A] Número asignado: 16
+[Terminal Terminal-B] Número asignado: 17
+[Terminal Terminal-C] Número asignado: 18
+[Terminal Terminal-A] Número asignado: 19
+[Terminal Terminal-B] Número asignado: 20
+
+Último número emitido (sin incrementar): 20
+
+Historial completo de números entregados:
+  Número 1 solicitado por terminal: Terminal-A
+  Número 2 solicitado por terminal: Terminal-B
+  Número 3 solicitado por terminal: Terminal-C
+  Número 4 solicitado por terminal: Terminal-A
+  Número 5 solicitado por terminal: Terminal-B
+  Número 6 solicitado por terminal: Terminal-C
+  Número 7 solicitado por terminal: Terminal-A
+  Número 8 solicitado por terminal: Terminal-B
+  Número 9 solicitado por terminal: Terminal-C
+  Número 10 solicitado por terminal: Terminal-A
+  Número 11 solicitado por terminal: Terminal-B
+  Número 12 solicitado por terminal: Terminal-C
+  Número 13 solicitado por terminal: Terminal-A
+  Número 14 solicitado por terminal: Terminal-B
+  Número 15 solicitado por terminal: Terminal-C
+  Número 16 solicitado por terminal: Terminal-A
+  Número 17 solicitado por terminal: Terminal-B
+  Número 18 solicitado por terminal: Terminal-C
+  Número 19 solicitado por terminal: Terminal-A
+  Número 20 solicitado por terminal: Terminal-B
+
+Total de números entregados: 20
+¿Números consecutivos sin repetir (1..N)?: true
+
+Ejercicio 18 - ejercicio18_movimientos_insumos
+Ejercicio 18: Registro Compartido de Movimientos de Insumos (Minas Tirith)
+¿Es el mismo registro en los tres sectores?: true
+Movimiento registrado: 2026-11-22 | ENTRADA | INS001 | cant: 100 | sector: Depósito
+Movimiento registrado: 2026-11-22 | ENTRADA | INS002 | cant: 50 | sector: Depósito
+Movimiento registrado: 2026-11-22 | SALIDA | INS001 | cant: 30 | sector: Consultorios
+Movimiento registrado: 2026-11-22 | SALIDA | INS001 | cant: 20 | sector: Laboratorio
+Movimiento registrado: 2026-11-22 | SALIDA | INS002 | cant: 10 | sector: Depósito
+RECHAZADO: Salida de 100 de 'INS002' supera el saldo disponible (40).
+Error: La cantidad debe ser positiva.
+
+Historial completo:
+  2026-11-22 | ENTRADA | INS001 | cant: 100 | sector: Depósito
+  2026-11-22 | ENTRADA | INS002 | cant: 50 | sector: Depósito
+  2026-11-22 | SALIDA | INS001 | cant: 30 | sector: Consultorios
+  2026-11-22 | SALIDA | INS001 | cant: 20 | sector: Laboratorio
+  2026-11-22 | SALIDA | INS002 | cant: 10 | sector: Depósito
+
+Saldos por insumo:
+  INS001: 50
+  INS002: 40
+
+Filtrar por insumo INS001:
+  2026-11-22 | ENTRADA | INS001 | cant: 100 | sector: Depósito
+  2026-11-22 | SALIDA | INS001 | cant: 30 | sector: Consultorios
+  2026-11-22 | SALIDA | INS001 | cant: 20 | sector: Laboratorio
+
+La lista devuelta es de solo lectura.
+Total en registro tras el intento (debe mantenerse): 5
+
+Ejercicio 19 - ejercicio19_cola_impresion_hospital
+Ejercicio 19: Cola Compartida de Impresión Administrativa (Minas Tirith)
+¿Es el mismo gestor de impresión?: true
+[Encolado] Doc[DOC-4] 'Informe_administrativo_4.pdf' (5 págs.) - Sector: Recepción | Pendientes: 9
+[Encolado] Doc[DOC-10] 'Informe_administrativo_10.pdf' (2 págs.) - Sector: Recepción | Pendientes: 10
+[Encolado] Doc[DOC-11] 'Informe_administrativo_11.pdf' (17 págs.) - Sector: Recepción | Pendientes: 11
+[Encolado] Doc[DOC-7] 'Informe_administrativo_7.pdf' (14 págs.) - Sector: Recepción | Pendientes: 9
+[Encolado] Doc[DOC-6] 'Informe_administrativo_6.pdf' (18 págs.) - Sector: Archivo | Pendientes: 9
+[Encolado] Doc[DOC-13] 'Informe_administrativo_13.pdf' (2 págs.) - Sector: Archivo | Pendientes: 13
+[Encolado] Doc[DOC-14] 'Informe_administrativo_14.pdf' (8 págs.) - Sector: Archivo | Pendientes: 14
+[Encolado] Doc[DOC-8] 'Informe_administrativo_8.pdf' (1 págs.) - Sector: Facturación | Pendientes: 9
+[Encolado] Doc[DOC-15] 'Informe_administrativo_15.pdf' (7 págs.) - Sector: Facturación | Pendientes: 15
+[Encolado] Doc[DOC-16] 'Informe_administrativo_16.pdf' (6 págs.) - Sector: Facturación | Pendientes: 16
+[Encolado] Doc[DOC-12] 'Informe_administrativo_12.pdf' (5 págs.) - Sector: Recepción | Pendientes: 16
+[Encolado] Doc[DOC-17] 'Informe_administrativo_17.pdf' (6 págs.) - Sector: Recepción | Pendientes: 17
+[Encolado] Doc[DOC-3] 'Informe_administrativo_3.pdf' (15 págs.) - Sector: Archivo | Pendientes: 9
+[Encolado] Doc[DOC-18] 'Informe_administrativo_18.pdf' (15 págs.) - Sector: Archivo | Pendientes: 18
+[Encolado] Doc[DOC-1] 'Informe_administrativo_1.pdf' (12 págs.) - Sector: Recepción | Pendientes: 9
+[Encolado] Doc[DOC-20] 'Informe_administrativo_20.pdf' (17 págs.) - Sector: Recepción | Pendientes: 20
+[Encolado] Doc[DOC-19] 'Informe_administrativo_19.pdf' (7 págs.) - Sector: Archivo | Pendientes: 20
+[Encolado] Doc[DOC-21] 'Informe_administrativo_21.pdf' (8 págs.) - Sector: Recepción | Pendientes: 21
+[Encolado] Doc[DOC-5] 'Informe_administrativo_5.pdf' (3 págs.) - Sector: Facturación | Pendientes: 21
+[Encolado] Doc[DOC-22] 'Informe_administrativo_22.pdf' (7 págs.) - Sector: Facturación | Pendientes: 22
+[Encolado] Doc[DOC-23] 'Informe_administrativo_23.pdf' (12 págs.) - Sector: Facturación | Pendientes: 23
+[Encolado] Doc[DOC-2] 'Informe_administrativo_2.pdf' (7 págs.) - Sector: Facturación | Pendientes: 23
+[Encolado] Doc[DOC-9] 'Informe_administrativo_9.pdf' (10 págs.) - Sector: Archivo | Pendientes: 23
+[Encolado] Doc[DOC-25] 'Informe_administrativo_25.pdf' (1 págs.) - Sector: Archivo | Pendientes: 24
+[Encolado] Doc[DOC-26] 'Informe_administrativo_26.pdf' (6 págs.) - Sector: Archivo | Pendientes: 25
+[Encolado] Doc[DOC-24] 'Informe_administrativo_24.pdf' (5 págs.) - Sector: Facturación | Pendientes: 26
+[Encolado] Doc[DOC-28] 'Informe_administrativo_28.pdf' (11 págs.) - Sector: Recepción | Pendientes: 28
+[Encolado] Doc[DOC-29] 'Informe_administrativo_29.pdf' (6 págs.) - Sector: Recepción | Pendientes: 29
+[Encolado] Doc[DOC-27] 'Informe_administrativo_27.pdf' (20 págs.) - Sector: Facturación | Pendientes: 27
+[Encolado] Doc[DOC-30] 'Informe_administrativo_30.pdf' (13 págs.) - Sector: Recepción | Pendientes: 30
+
+Documentos encolados: 30
+[Imprimiendo] Doc[DOC-5] 'Informe_administrativo_5.pdf' (3 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-2] 'Informe_administrativo_2.pdf' (7 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-3] 'Informe_administrativo_3.pdf' (15 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-1] 'Informe_administrativo_1.pdf' (12 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-8] 'Informe_administrativo_8.pdf' (1 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-4] 'Informe_administrativo_4.pdf' (5 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-7] 'Informe_administrativo_7.pdf' (14 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-6] 'Informe_administrativo_6.pdf' (18 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-9] 'Informe_administrativo_9.pdf' (10 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-10] 'Informe_administrativo_10.pdf' (2 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-11] 'Informe_administrativo_11.pdf' (17 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-12] 'Informe_administrativo_12.pdf' (5 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-13] 'Informe_administrativo_13.pdf' (2 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-14] 'Informe_administrativo_14.pdf' (8 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-15] 'Informe_administrativo_15.pdf' (7 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-16] 'Informe_administrativo_16.pdf' (6 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-17] 'Informe_administrativo_17.pdf' (6 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-18] 'Informe_administrativo_18.pdf' (15 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-19] 'Informe_administrativo_19.pdf' (7 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-20] 'Informe_administrativo_20.pdf' (17 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-21] 'Informe_administrativo_21.pdf' (8 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-22] 'Informe_administrativo_22.pdf' (7 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-23] 'Informe_administrativo_23.pdf' (12 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-25] 'Informe_administrativo_25.pdf' (1 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-26] 'Informe_administrativo_26.pdf' (6 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-24] 'Informe_administrativo_24.pdf' (5 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-27] 'Informe_administrativo_27.pdf' (20 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-28] 'Informe_administrativo_28.pdf' (11 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-29] 'Informe_administrativo_29.pdf' (6 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-30] 'Informe_administrativo_30.pdf' (13 págs.) - Sector: Recepción ... completado.
+
+Informe de trabajos procesados
+  Doc[DOC-5] 'Informe_administrativo_5.pdf' (3 págs.) - Sector: Facturación
+  Doc[DOC-2] 'Informe_administrativo_2.pdf' (7 págs.) - Sector: Facturación
+  Doc[DOC-3] 'Informe_administrativo_3.pdf' (15 págs.) - Sector: Archivo
+  Doc[DOC-1] 'Informe_administrativo_1.pdf' (12 págs.) - Sector: Recepción
+  Doc[DOC-8] 'Informe_administrativo_8.pdf' (1 págs.) - Sector: Facturación
+  Doc[DOC-4] 'Informe_administrativo_4.pdf' (5 págs.) - Sector: Recepción
+  Doc[DOC-7] 'Informe_administrativo_7.pdf' (14 págs.) - Sector: Recepción
+  Doc[DOC-6] 'Informe_administrativo_6.pdf' (18 págs.) - Sector: Archivo
+  Doc[DOC-9] 'Informe_administrativo_9.pdf' (10 págs.) - Sector: Archivo
+  Doc[DOC-10] 'Informe_administrativo_10.pdf' (2 págs.) - Sector: Recepción
+  Doc[DOC-11] 'Informe_administrativo_11.pdf' (17 págs.) - Sector: Recepción
+  Doc[DOC-12] 'Informe_administrativo_12.pdf' (5 págs.) - Sector: Recepción
+  Doc[DOC-13] 'Informe_administrativo_13.pdf' (2 págs.) - Sector: Archivo
+  Doc[DOC-14] 'Informe_administrativo_14.pdf' (8 págs.) - Sector: Archivo
+  Doc[DOC-15] 'Informe_administrativo_15.pdf' (7 págs.) - Sector: Facturación
+  Doc[DOC-16] 'Informe_administrativo_16.pdf' (6 págs.) - Sector: Facturación
+  Doc[DOC-17] 'Informe_administrativo_17.pdf' (6 págs.) - Sector: Recepción
+  Doc[DOC-18] 'Informe_administrativo_18.pdf' (15 págs.) - Sector: Archivo
+  Doc[DOC-19] 'Informe_administrativo_19.pdf' (7 págs.) - Sector: Archivo
+  Doc[DOC-20] 'Informe_administrativo_20.pdf' (17 págs.) - Sector: Recepción
+  Doc[DOC-21] 'Informe_administrativo_21.pdf' (8 págs.) - Sector: Recepción
+  Doc[DOC-22] 'Informe_administrativo_22.pdf' (7 págs.) - Sector: Facturación
+  Doc[DOC-23] 'Informe_administrativo_23.pdf' (12 págs.) - Sector: Facturación
+  Doc[DOC-25] 'Informe_administrativo_25.pdf' (1 págs.) - Sector: Archivo
+  Doc[DOC-26] 'Informe_administrativo_26.pdf' (6 págs.) - Sector: Archivo
+  Doc[DOC-24] 'Informe_administrativo_24.pdf' (5 págs.) - Sector: Facturación
+  Doc[DOC-27] 'Informe_administrativo_27.pdf' (20 págs.) - Sector: Facturación
+  Doc[DOC-28] 'Informe_administrativo_28.pdf' (11 págs.) - Sector: Recepción
+  Doc[DOC-29] 'Informe_administrativo_29.pdf' (6 págs.) - Sector: Recepción
+  Doc[DOC-30] 'Informe_administrativo_30.pdf' (13 págs.) - Sector: Recepción
+Total procesados: 30
+Pendientes en cola: 0
+
+¿Todos los documentos procesados exactamente una vez?: true
+
+Ejercicio 20 - ejercicio20_turnos_consultorio
+Ejercicio 20: Administrador Concurrente de Turnos (Casas de Curación)
+¿Es el mismo administrador de turnos?: true
+
+Se simulan 25 hilos intentando reservar el mismo turno (Gandalf, 2026-11-01, 10:00)...
+[ÉXITO] Turno reservado: Frodo-0 | Gandalf el Blanco | 2026-11-01 10:00
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+
+Turnos reservados exitosamente: 1
+¿Solo una solicitud resultó exitosa?: true
+[RECHAZADO] No existe turno para cancelar en Sauron 2026-11-01 14:00
+¿Cancelar inexistente no modifica agenda?: true
+[CANCELADO] Turno liberado: Frodo-0 | Gandalf el Blanco | 2026-11-01 10:00
+
+Agenda tras cancelar turno válido:

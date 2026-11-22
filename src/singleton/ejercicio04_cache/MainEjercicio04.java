@@ -3,7 +3,7 @@ package singleton.ejercicio04_cache;
 public class MainEjercicio04 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 04: Caché en Memoria (Rivendell) ===");
+        System.out.println("Ejercicio 04: Caché en Memoria (Rivendell)");
 
         DepositoElficoRivendell cache1 = DepositoElficoRivendell.getInstancia();
         DepositoElficoRivendell cache2 = DepositoElficoRivendell.getInstancia();

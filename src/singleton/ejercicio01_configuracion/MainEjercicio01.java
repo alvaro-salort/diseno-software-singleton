@@ -3,7 +3,7 @@ package singleton.ejercicio01_configuracion;
 public class MainEjercicio01 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 01: Configuración de la Comarca ===");
+        System.out.println("Ejercicio 01: Configuración de la Comarca");
 
         ConfiguracionComarca config1 = ConfiguracionComarca.getInstancia();
         ConfiguracionComarca config2 = ConfiguracionComarca.getInstancia();

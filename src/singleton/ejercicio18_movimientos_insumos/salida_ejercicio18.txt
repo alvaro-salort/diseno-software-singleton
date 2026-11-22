@@ -1,0 +1,28 @@
+Ejercicio 18: Registro Compartido de Movimientos de Insumos (Minas Tirith)
+¿Es el mismo registro en los tres sectores?: true
+Movimiento registrado: 2026-11-22 | ENTRADA | INS001 | cant: 100 | sector: Depósito
+Movimiento registrado: 2026-11-22 | ENTRADA | INS002 | cant: 50 | sector: Depósito
+Movimiento registrado: 2026-11-22 | SALIDA | INS001 | cant: 30 | sector: Consultorios
+Movimiento registrado: 2026-11-22 | SALIDA | INS001 | cant: 20 | sector: Laboratorio
+Movimiento registrado: 2026-11-22 | SALIDA | INS002 | cant: 10 | sector: Depósito
+RECHAZADO: Salida de 100 de 'INS002' supera el saldo disponible (40).
+Error: La cantidad debe ser positiva.
+
+Historial completo:
+  2026-11-22 | ENTRADA | INS001 | cant: 100 | sector: Depósito
+  2026-11-22 | ENTRADA | INS002 | cant: 50 | sector: Depósito
+  2026-11-22 | SALIDA | INS001 | cant: 30 | sector: Consultorios
+  2026-11-22 | SALIDA | INS001 | cant: 20 | sector: Laboratorio
+  2026-11-22 | SALIDA | INS002 | cant: 10 | sector: Depósito
+
+Saldos por insumo:
+  INS001: 50
+  INS002: 40
+
+Filtrar por insumo INS001:
+  2026-11-22 | ENTRADA | INS001 | cant: 100 | sector: Depósito
+  2026-11-22 | SALIDA | INS001 | cant: 30 | sector: Consultorios
+  2026-11-22 | SALIDA | INS001 | cant: 20 | sector: Laboratorio
+
+La lista devuelta es de solo lectura.
+Total en registro tras el intento (debe mantenerse): 5

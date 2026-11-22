@@ -3,7 +3,7 @@ package singleton.ejercicio06_tema;
 public class MainEjercicio06 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 06: Gestor de Temas Visuales ===");
+        System.out.println("Ejercicio 06: Gestor de Temas Visuales");
 
         GestorTemaTierraMedia vista1 = GestorTemaTierraMedia.getInstancia();
         GestorTemaTierraMedia vista2 = GestorTemaTierraMedia.getInstancia();

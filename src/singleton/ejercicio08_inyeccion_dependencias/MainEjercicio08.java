@@ -3,7 +3,7 @@ package singleton.ejercicio08_inyeccion_dependencias;
 public class MainEjercicio08 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 08: Inyección de Dependencias con Singleton ===");
+        System.out.println("Ejercicio 08: Inyección de Dependencias con Singleton");
 
         PasarelaPago pasarelaReal = PasarelaPagoErebor.getInstancia();
 

@@ -1,0 +1,5 @@
+Ejercicio 03: Logger de Eventos (Minas Tirith)
+¿Es el mismo logger?: true
+[2026-11-22 18:52:42] [INFO] Cambio de guardia completado.
+[2026-11-22 18:52:42] [WARNING] Sombras detectadas cerca de Osgiliath.
+[2026-11-22 18:52:42] [ERROR] Ataque inminente a los muros.

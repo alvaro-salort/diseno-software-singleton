@@ -10,3 +10,7 @@ Los médicos de Gondor emiten recetas, partes de alta y decretos de cuarentena e
 ### Clases del Paquete
 * GestorImpresionHospitalMinasTirith.java: Singleton multihilo que gestiona una cola segura de impresión con reporte de trabajos procesados.
 * MainEjercicio19.java: Ejecutable con concurrencia masiva que verifica el procesamiento sin duplicados ni pérdida de tareas.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio19.png)

@@ -18,7 +18,7 @@ public class MainEjercicio15 implements Runnable {
     }
 
     public static void main(String[] args) throws InterruptedException {
-        System.out.println("=== Ejercicio 15: Gestor Concurrente de Reservas (Sala de Lectura, Rivendell) ===");
+        System.out.println("Ejercicio 15: Gestor Concurrente de Reservas (Sala de Lectura, Rivendell)");
 
         GestorReservasRivendell gestor1 = GestorReservasRivendell.getInstancia();
         GestorReservasRivendell gestor2 = GestorReservasRivendell.getInstancia();

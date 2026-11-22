@@ -93,4 +93,10 @@ MainPrincipal
 
 Cada paquete contiene su propio `MainEjercicioXX.java` para probarse de forma independiente desde el IDE o por terminal.
 
+---
+
+## Capturas de ejecución
+
+Cada README de ejercicio incluye la salida individual en `salida_ejercicioXX.png` y `salida_ejercicioXX.txt`. La ejecución completa de los 20 ejercicios está en `salida_consola.txt` y `salida_consola.png`.
+
 

@@ -1,0 +1,100 @@
+Ejercicio 19: Cola Compartida de Impresión Administrativa (Minas Tirith)
+¿Es el mismo gestor de impresión?: true
+[Encolado] Doc[DOC-4] 'Informe_administrativo_4.pdf' (5 págs.) - Sector: Recepción | Pendientes: 9
+[Encolado] Doc[DOC-10] 'Informe_administrativo_10.pdf' (2 págs.) - Sector: Recepción | Pendientes: 10
+[Encolado] Doc[DOC-11] 'Informe_administrativo_11.pdf' (17 págs.) - Sector: Recepción | Pendientes: 11
+[Encolado] Doc[DOC-7] 'Informe_administrativo_7.pdf' (14 págs.) - Sector: Recepción | Pendientes: 9
+[Encolado] Doc[DOC-6] 'Informe_administrativo_6.pdf' (18 págs.) - Sector: Archivo | Pendientes: 9
+[Encolado] Doc[DOC-13] 'Informe_administrativo_13.pdf' (2 págs.) - Sector: Archivo | Pendientes: 13
+[Encolado] Doc[DOC-14] 'Informe_administrativo_14.pdf' (8 págs.) - Sector: Archivo | Pendientes: 14
+[Encolado] Doc[DOC-8] 'Informe_administrativo_8.pdf' (1 págs.) - Sector: Facturación | Pendientes: 9
+[Encolado] Doc[DOC-15] 'Informe_administrativo_15.pdf' (7 págs.) - Sector: Facturación | Pendientes: 15
+[Encolado] Doc[DOC-16] 'Informe_administrativo_16.pdf' (6 págs.) - Sector: Facturación | Pendientes: 16
+[Encolado] Doc[DOC-12] 'Informe_administrativo_12.pdf' (5 págs.) - Sector: Recepción | Pendientes: 16
+[Encolado] Doc[DOC-17] 'Informe_administrativo_17.pdf' (6 págs.) - Sector: Recepción | Pendientes: 17
+[Encolado] Doc[DOC-3] 'Informe_administrativo_3.pdf' (15 págs.) - Sector: Archivo | Pendientes: 9
+[Encolado] Doc[DOC-18] 'Informe_administrativo_18.pdf' (15 págs.) - Sector: Archivo | Pendientes: 18
+[Encolado] Doc[DOC-1] 'Informe_administrativo_1.pdf' (12 págs.) - Sector: Recepción | Pendientes: 9
+[Encolado] Doc[DOC-20] 'Informe_administrativo_20.pdf' (17 págs.) - Sector: Recepción | Pendientes: 20
+[Encolado] Doc[DOC-19] 'Informe_administrativo_19.pdf' (7 págs.) - Sector: Archivo | Pendientes: 20
+[Encolado] Doc[DOC-21] 'Informe_administrativo_21.pdf' (8 págs.) - Sector: Recepción | Pendientes: 21
+[Encolado] Doc[DOC-5] 'Informe_administrativo_5.pdf' (3 págs.) - Sector: Facturación | Pendientes: 21
+[Encolado] Doc[DOC-22] 'Informe_administrativo_22.pdf' (7 págs.) - Sector: Facturación | Pendientes: 22
+[Encolado] Doc[DOC-23] 'Informe_administrativo_23.pdf' (12 págs.) - Sector: Facturación | Pendientes: 23
+[Encolado] Doc[DOC-2] 'Informe_administrativo_2.pdf' (7 págs.) - Sector: Facturación | Pendientes: 23
+[Encolado] Doc[DOC-9] 'Informe_administrativo_9.pdf' (10 págs.) - Sector: Archivo | Pendientes: 23
+[Encolado] Doc[DOC-25] 'Informe_administrativo_25.pdf' (1 págs.) - Sector: Archivo | Pendientes: 24
+[Encolado] Doc[DOC-26] 'Informe_administrativo_26.pdf' (6 págs.) - Sector: Archivo | Pendientes: 25
+[Encolado] Doc[DOC-24] 'Informe_administrativo_24.pdf' (5 págs.) - Sector: Facturación | Pendientes: 26
+[Encolado] Doc[DOC-28] 'Informe_administrativo_28.pdf' (11 págs.) - Sector: Recepción | Pendientes: 28
+[Encolado] Doc[DOC-29] 'Informe_administrativo_29.pdf' (6 págs.) - Sector: Recepción | Pendientes: 29
+[Encolado] Doc[DOC-27] 'Informe_administrativo_27.pdf' (20 págs.) - Sector: Facturación | Pendientes: 27
+[Encolado] Doc[DOC-30] 'Informe_administrativo_30.pdf' (13 págs.) - Sector: Recepción | Pendientes: 30
+
+Documentos encolados: 30
+[Imprimiendo] Doc[DOC-5] 'Informe_administrativo_5.pdf' (3 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-2] 'Informe_administrativo_2.pdf' (7 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-3] 'Informe_administrativo_3.pdf' (15 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-1] 'Informe_administrativo_1.pdf' (12 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-8] 'Informe_administrativo_8.pdf' (1 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-4] 'Informe_administrativo_4.pdf' (5 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-7] 'Informe_administrativo_7.pdf' (14 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-6] 'Informe_administrativo_6.pdf' (18 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-9] 'Informe_administrativo_9.pdf' (10 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-10] 'Informe_administrativo_10.pdf' (2 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-11] 'Informe_administrativo_11.pdf' (17 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-12] 'Informe_administrativo_12.pdf' (5 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-13] 'Informe_administrativo_13.pdf' (2 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-14] 'Informe_administrativo_14.pdf' (8 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-15] 'Informe_administrativo_15.pdf' (7 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-16] 'Informe_administrativo_16.pdf' (6 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-17] 'Informe_administrativo_17.pdf' (6 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-18] 'Informe_administrativo_18.pdf' (15 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-19] 'Informe_administrativo_19.pdf' (7 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-20] 'Informe_administrativo_20.pdf' (17 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-21] 'Informe_administrativo_21.pdf' (8 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-22] 'Informe_administrativo_22.pdf' (7 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-23] 'Informe_administrativo_23.pdf' (12 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-25] 'Informe_administrativo_25.pdf' (1 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-26] 'Informe_administrativo_26.pdf' (6 págs.) - Sector: Archivo ... completado.
+[Imprimiendo] Doc[DOC-24] 'Informe_administrativo_24.pdf' (5 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-27] 'Informe_administrativo_27.pdf' (20 págs.) - Sector: Facturación ... completado.
+[Imprimiendo] Doc[DOC-28] 'Informe_administrativo_28.pdf' (11 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-29] 'Informe_administrativo_29.pdf' (6 págs.) - Sector: Recepción ... completado.
+[Imprimiendo] Doc[DOC-30] 'Informe_administrativo_30.pdf' (13 págs.) - Sector: Recepción ... completado.
+
+Informe de trabajos procesados
+  Doc[DOC-5] 'Informe_administrativo_5.pdf' (3 págs.) - Sector: Facturación
+  Doc[DOC-2] 'Informe_administrativo_2.pdf' (7 págs.) - Sector: Facturación
+  Doc[DOC-3] 'Informe_administrativo_3.pdf' (15 págs.) - Sector: Archivo
+  Doc[DOC-1] 'Informe_administrativo_1.pdf' (12 págs.) - Sector: Recepción
+  Doc[DOC-8] 'Informe_administrativo_8.pdf' (1 págs.) - Sector: Facturación
+  Doc[DOC-4] 'Informe_administrativo_4.pdf' (5 págs.) - Sector: Recepción
+  Doc[DOC-7] 'Informe_administrativo_7.pdf' (14 págs.) - Sector: Recepción
+  Doc[DOC-6] 'Informe_administrativo_6.pdf' (18 págs.) - Sector: Archivo
+  Doc[DOC-9] 'Informe_administrativo_9.pdf' (10 págs.) - Sector: Archivo
+  Doc[DOC-10] 'Informe_administrativo_10.pdf' (2 págs.) - Sector: Recepción
+  Doc[DOC-11] 'Informe_administrativo_11.pdf' (17 págs.) - Sector: Recepción
+  Doc[DOC-12] 'Informe_administrativo_12.pdf' (5 págs.) - Sector: Recepción
+  Doc[DOC-13] 'Informe_administrativo_13.pdf' (2 págs.) - Sector: Archivo
+  Doc[DOC-14] 'Informe_administrativo_14.pdf' (8 págs.) - Sector: Archivo
+  Doc[DOC-15] 'Informe_administrativo_15.pdf' (7 págs.) - Sector: Facturación
+  Doc[DOC-16] 'Informe_administrativo_16.pdf' (6 págs.) - Sector: Facturación
+  Doc[DOC-17] 'Informe_administrativo_17.pdf' (6 págs.) - Sector: Recepción
+  Doc[DOC-18] 'Informe_administrativo_18.pdf' (15 págs.) - Sector: Archivo
+  Doc[DOC-19] 'Informe_administrativo_19.pdf' (7 págs.) - Sector: Archivo
+  Doc[DOC-20] 'Informe_administrativo_20.pdf' (17 págs.) - Sector: Recepción
+  Doc[DOC-21] 'Informe_administrativo_21.pdf' (8 págs.) - Sector: Recepción
+  Doc[DOC-22] 'Informe_administrativo_22.pdf' (7 págs.) - Sector: Facturación
+  Doc[DOC-23] 'Informe_administrativo_23.pdf' (12 págs.) - Sector: Facturación
+  Doc[DOC-25] 'Informe_administrativo_25.pdf' (1 págs.) - Sector: Archivo
+  Doc[DOC-26] 'Informe_administrativo_26.pdf' (6 págs.) - Sector: Archivo
+  Doc[DOC-24] 'Informe_administrativo_24.pdf' (5 págs.) - Sector: Facturación
+  Doc[DOC-27] 'Informe_administrativo_27.pdf' (20 págs.) - Sector: Facturación
+  Doc[DOC-28] 'Informe_administrativo_28.pdf' (11 págs.) - Sector: Recepción
+  Doc[DOC-29] 'Informe_administrativo_29.pdf' (6 págs.) - Sector: Recepción
+  Doc[DOC-30] 'Informe_administrativo_30.pdf' (13 págs.) - Sector: Recepción
+Total procesados: 30
+Pendientes en cola: 0
+
+¿Todos los documentos procesados exactamente una vez?: true

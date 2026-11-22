@@ -1,0 +1,21 @@
+Ejercicio 16: Configuración General de un Hospital (Casas de Curación)
+¿Es la misma instancia en Recepción y Consultorios?: true
+Configuración inicial:
+  Nombre: Casas de Curación de Minas Tirith
+  Apertura: 8:00
+  Cierre: 20:00
+  Duración turno: 30 min
+
+Tras modificar desde Recepción:
+  Apertura vista desde Consultorios: 9:00
+  Cierre visto desde Consultorios: 18:00
+  Duración vista desde Consultorios: 20 min
+Error: El horario de cierre debe ser posterior al de apertura.
+Error: La duración del turno debe ser positiva.
+
+Tras intentos inválidos (deben mantenerse los valores previos):
+  Apertura: 9:00
+  Cierre: 18:00
+  Duración: 20 min
+
+¿Una tercera consulta crea nueva instancia?: false

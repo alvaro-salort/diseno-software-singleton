@@ -1,0 +1,5 @@
+Ejercicio 09: Métricas de Rendimiento (Saruman)
+¿Es el mismo colector?: true
+--- Resumen de Métricas de Saruman ---
+ • mensajes.cuervos_despachados: 1
+ • avistamiento.jinetes_rohan: 3

@@ -1,0 +1,14 @@
+Ejercicio 14: Administrador Único de Préstamos (Minas Tirith)
+¿Es el mismo administrador en ambos mostradores?: true
+PRÉSTAMO REGISTRADO: Ejemplar E001 -> Socio: Frodo (fecha: 2026-11-22)
+RECHAZADO: El ejemplar 'E001' ya está prestado a Frodo.
+PRÉSTAMO REGISTRADO: Ejemplar E002 -> Socio: Sam (fecha: 2026-11-22)
+
+Préstamos activos de Frodo:
+  Ejemplar E001 -> Socio: Frodo (fecha: 2026-11-22)
+
+Préstamos activos de Sam:
+  Ejemplar E002 -> Socio: Sam (fecha: 2026-11-22)
+DEVOLUCIÓN REGISTRADA: Ejemplar E001 -> Socio: Frodo (fecha: 2026-11-22) - ejemplar habilitado nuevamente.
+RECHAZADO: El ejemplar 'E001' no tiene un préstamo activo.
+PRÉSTAMO REGISTRADO: Ejemplar E001 -> Socio: Merry (fecha: 2026-11-22)

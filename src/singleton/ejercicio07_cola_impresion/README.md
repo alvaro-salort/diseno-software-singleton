@@ -11,3 +11,7 @@ El escribano de guerra recibe órdenes de marcha, mapas y edictos desde todos lo
 * DocumentoPergamino.java: Objeto de valor con título, autor, páginas y prioridad.
 * ColaImpresionGondor.java: Singleton con estructura de cola concurrente thread-safe.
 * MainEjercicio07.java: Simula múltiples hilos enviando órdenes de batalla y su procesamiento en orden secuencial estricto.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio07.png)

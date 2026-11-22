@@ -1,0 +1,5 @@
+Ejercicio 05: Controlador de Hardware Único
+¿Es el mismo controlador de hardware?: true
+Ejecutando comando en el martillo: FORJAR_ESPADA
+Comando 'FORJAR_ESCUDO' rechazado: el martillo está MANTENIMIENTO
+Ejecutando comando en el martillo: FORJAR_ESCUDO

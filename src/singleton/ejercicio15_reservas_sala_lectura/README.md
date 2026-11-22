@@ -10,3 +10,7 @@ El rincón más sagrado de la biblioteca dispone de espacio únicamente para 10 
 ### Clases del Paquete
 * SantuarioEarendil.java: Singleton concurrente que utiliza sincronización atómica para la reserva y cancelación de lugares.
 * MainEjercicio15.java: Ejecutable multihilo (ExecutorService) que dispara 30 solicitudes en paralelo para verificar la protección del cupo máximo.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio15.png)

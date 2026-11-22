@@ -1,0 +1,6 @@
+Ejercicio 04: Caché en Memoria (Rivendell)
+¿Es la misma instancia?: true
+Obtener 'espada': Fragmentos de Narsil
+¿Contiene 'anillo'?: true
+¿Contiene 'anillo' luego de eliminar?: false
+Cantidad de elementos: 1

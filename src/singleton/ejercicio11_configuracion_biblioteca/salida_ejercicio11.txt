@@ -1,0 +1,15 @@
+Ejercicio 11: Configuración General de la Biblioteca (Rivendell)
+¿Es la misma instancia en ambos módulos?: true
+Configuración inicial:
+  Nombre: Biblioteca de Rivendell
+  Máx libros por socio: 5
+  Plazo de devolución (días): 30
+
+Tras modificar el plazo desde Préstamos (14 días):
+  Plazo visto desde Consultas: 14
+Error: El máximo de libros por socio debe ser mayor a cero.
+Error: El nombre de la biblioteca no puede estar vacío.
+
+Valores tras intentos inválidos (deben mantenerse):
+  Nombre: Biblioteca de Rivendell
+  Máx libros: 5

@@ -10,3 +10,7 @@ Elrond protege las fronteras de Imladris invocando el poder del río Bruinen baj
 ### Clases del Paquete
 * ConfiguracionBibliotecaRivendell.java: Singleton que valida y expone los parámetros institucionales inmutables.
 * MainEjercicio11.java: Cliente de prueba que invoca la configuración desde los módulos de Préstamos y Consultas, verificando que operan sobre la misma referencia (instA == instB).
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio11.png)

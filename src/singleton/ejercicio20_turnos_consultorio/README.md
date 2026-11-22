@@ -10,3 +10,7 @@ Durante la batalla, múltiples sanadores intentan asignar a los heridos graves l
 ### Clases del Paquete
 * GestorTurnosCasasCuracion.java: Singleton que encapsula la agenda de profesionales y ejecuta reservas atómicas en entornos concurrentes.
 * MainEjercicio20.java: Prueba de estrés con 20 hilos lanzados simultáneamente hacia un único turno, confirmando la asignación exclusiva.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio20.png)

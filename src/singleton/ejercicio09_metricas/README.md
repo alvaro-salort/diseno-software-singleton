@@ -10,3 +10,7 @@ Saruman supervisa el conteo de tropas, marchas y avistamientos reportado por cue
 ### Clases del Paquete
 * MonitorMetricasOrthanc.java: Singleton de alto rendimiento con acumuladores atómicos y purga automática por capacidad.
 * MainEjercicio09.java: Dispara hilos en paralelo simulando reportes simultáneos de vigilancia y exporta el informe final consolidado.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio09.png)

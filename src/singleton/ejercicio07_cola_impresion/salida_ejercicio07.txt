@@ -1,0 +1,8 @@
+Ejercicio 07: Cola de Impresión de Pergaminos
+¿Es la misma cola?: true
+Encolado: 'estrategia_defensa.txt' enviado por Faramir
+Encolado: 'suministros_flechas.txt' enviado por Beregond
+Pendientes: 2
+Imprimiendo pergamino: 'estrategia_defensa.txt' enviado por Faramir
+Imprimiendo pergamino: 'suministros_flechas.txt' enviado por Beregond
+La cola de impresión está vacía.

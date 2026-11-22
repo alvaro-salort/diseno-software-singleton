@@ -86,7 +86,7 @@ public class GestorImpresionHospitalMinasTirith {
     }
 
     public void emitirInforme() {
-        System.out.println("\n=== Informe de Trabajos Procesados ===");
+        System.out.println("\nInforme de trabajos procesados");
         synchronized (procesados) {
             for (Documento d : procesados) {
                 System.out.println("  " + d);

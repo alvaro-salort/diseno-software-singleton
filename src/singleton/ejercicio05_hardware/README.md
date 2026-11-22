@@ -10,3 +10,7 @@ En las fraguas bajo la montaña, el gran martillo mecánico opera sobre un únic
 ### Clases del Paquete
 * ControladorMartilloForja.java: Singleton que supervisa el estado del enlace, valida la disponibilidad en línea del dispositivo y envía secuencias de impacto.
 * MainEjercicio05.java: Simula dos puestos de trabajo intentando emitir instrucciones y comprueba la verificación de estado previo.
+
+### Salida en consola
+
+![Salida del ejercicio](salida_ejercicio05.png)

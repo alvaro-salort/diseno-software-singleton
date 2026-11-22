@@ -3,7 +3,7 @@ package singleton.ejercicio02_conexion;
 public class MainEjercicio02 {
 
     public static void main(String[] args) {
-        System.out.println("=== Ejercicio 02: Conexión Única con los Palantíri ===");
+        System.out.println("Ejercicio 02: Conexión Única con los Palantíri");
 
         GestorConexionPalantir enlace1 = GestorConexionPalantir.getInstancia();
         GestorConexionPalantir enlace2 = GestorConexionPalantir.getInstancia();

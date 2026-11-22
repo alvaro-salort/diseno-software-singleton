@@ -1,0 +1,37 @@
+Ejercicio 20: Administrador Concurrente de Turnos (Casas de Curación)
+¿Es el mismo administrador de turnos?: true
+
+Se simulan 25 hilos intentando reservar el mismo turno (Gandalf, 2026-11-01, 10:00)...
+[ÉXITO] Turno reservado: Frodo-0 | Gandalf el Blanco | 2026-11-01 10:00
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+[RECHAZADO] Horario ya ocupado por: Frodo-0
+
+Turnos reservados exitosamente: 1
+¿Solo una solicitud resultó exitosa?: true
+[RECHAZADO] No existe turno para cancelar en Sauron 2026-11-01 14:00
+¿Cancelar inexistente no modifica agenda?: true
+[CANCELADO] Turno liberado: Frodo-0 | Gandalf el Blanco | 2026-11-01 10:00
+
+Agenda tras cancelar turno válido:
